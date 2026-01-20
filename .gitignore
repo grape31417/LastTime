@@ -1,0 +1,34 @@
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Android
+local.properties
+*.apk
+*.ap_
+*.aab
+
+# macOS
+.DS_Store
+
+# Kotlin
+*.kotlin_module
+*.kotlin_metadata
+
+# Logs
+*.log
+
+# Node/JS
+node_modules/
+kotlin-js-store/
+
